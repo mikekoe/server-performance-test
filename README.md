@@ -22,12 +22,22 @@ It helps system administrators, developers, and DevOps engineers quickly underst
 
 ```bash
 git clone https://github.com/mikekoe/server-performance-test.git
+```
 
+
+2. Navigate to the project directory
+```bash
 cd server-performance-test
+```
 
+3. Make the file executable
+```bash
 chmod +x server-stats.sh
+```
 
+4. Run the script
+```bash
 ./server-stats.sh
-
+```
 
 Project URL: https://roadmap.sh/projects/server-stats
