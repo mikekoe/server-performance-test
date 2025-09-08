@@ -1,28 +1,33 @@
 #server-performance-test
 
-1. Create the git repository
+A simple and portable Bash script that analyzes **basic server performance stats** on macOS and Linux.  
+It helps system administrators, developers, and DevOps engineers quickly understand system health in one command.
 
-2. Create the file "server-stats.sh" on your local directory
-   vim server-stats.sh
+---
 
-3. Initialize git
-   git init
+##  Features
+-  Total CPU usage (user + system)
+-  Memory usage (free vs used, with percentage)
+-  Disk usage (free vs used, with percentage)
+-  Top 5 processes by **CPU usage**
+-  Top 5 processes by **memory usage**
+-  OS version and system uptime
+-  Easily extendable with extra stats (load average, logged-in users, failed login attempts, etc.)
 
-4. Input the test commands on the server-stats.sh file
+---
 
-5. Create the README.md file and input the instructions
-   touch README.md
+##  Installation
 
-6. Make the file executable
-   chmod +x server-stats.sh
+1. Clone the repository:
 
-7. Add the git remote server link
-   git remote add origin <<git repo link>>
+```bash
+git clone https://github.com/mikekoe/server-performance-test.git
 
-8. Add the files, commit then and push them to your github repository
-   git add .
-   git commit -m "Adding the server stat files"
-   git push -u origin main
+cd server-performance-test
+
+chmod +x server-stats.sh
+
+./server-stats.sh
 
 
 Project URL: https://roadmap.sh/projects/server-stats
